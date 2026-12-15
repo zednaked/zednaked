@@ -49,7 +49,7 @@ scene tree cut down to something workable.
 
 ### Animation
 
-I direct short films the way I build tools: in code, measured, changed by a
+I direct short animations the way I build tools: in code, measured, changed by a
 number rather than by hand.
 
 **Ciberteia teaser** (30 s) — a teaser for
@@ -61,16 +61,6 @@ harder", the fix was a number: the white now lands 8.4 dB above the mass.
 <img src="media/ciberteia-4s.webp" width="570" alt="Ciberteia teaser: a pulse of light running along a neuron, with the line 'and wake up again at level one'">
 
 https://github.com/user-attachments/assets/def71187-dbff-42b8-8c53-0ab1404ce9ad
-
-**Show da Turma** (37 s) — a troupe of
-monsters puts on a talent show on a puppet stage, rigged and animated by
-Claude Code with me directing. A note like "the arms tremble" became a measurement and then a gate:
-the second difference of each joint's angle per frame, and nothing ships while
-it reads above the limit. Characters from Kenney's Monster Builder (CC0).
-
-<img src="media/o-show-da-turma-4s.webp" width="570" alt="Show da Turma: three cartoon monsters on a puppet stage">
-
-https://github.com/user-attachments/assets/d886e5e9-3412-4754-9a49-ca3cd1a108f4
 
 ### Systems
 
