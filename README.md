@@ -17,14 +17,7 @@ GDExtension work when the editor won't do what you need.
 
 **zednaked@gmail.com** · [LinkedIn](https://www.linkedin.com/in/thiago-g/)
 
-### Godot
-
-**[ZGT](https://github.com/zednaked/zgt)** — A real terminal inside the
-Godot editor's bottom panel. A C++ GDExtension that runs your shell on a
-pseudoterminal and draws the character grid itself, so it behaves the same on
-X11 and Wayland with no window embedding. Tabs, mouse forwarding, scrollback
-search, truecolor — enough to run `nvim`, `htop` or `lazygit` without leaving
-the editor.
+### Web
 
 **[playable-budget](https://github.com/zednaked/playable-budget)** — A playable
 ad in PixiJS v8, one HTML file at 630 KB: 31% of Meta's 2 MB cap, with every
@@ -33,19 +26,6 @@ bundles three renderers by default, and keeping only WebGL saved 66 KB; inlining
 the art as base64 costs a third on top. An empty Godot 4.7 web export is 39.8 MB,
 19 times the cap, before a single sprite.
 [Play it](https://zednaked.github.io/playable-budget/).
-
-**[godot-unreachable](https://github.com/zednaked/godot-unreachable)** — Finds
-the files a Godot 4 game can never load, by reachability from what the engine
-actually loads rather than by counting references: two files that only cite each
-other are dead together. Every file it reports can be deleted on a scratch copy and
-checked: cold reimport clean, headless test suites still at zero failures. The
-first version failed that check, on a font fallback that lives in the `.import`
-file. One Python file, no
-Godot needed, `--fail` for CI.
-
-**[mcpgodot](https://github.com/zednaked/mcpgodot)** — MCP server for Godot 4.
-Scene operations an agent can actually drive, with the token cost of reading a
-scene tree cut down to something workable.
 
 ### Animation
 
