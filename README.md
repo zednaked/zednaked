@@ -11,9 +11,10 @@ du Louvre in 2015. **[Portfolio and reel](https://zed.art.br/)**:
 painting, games and creative work for the browser, told in three chapters, with
 a 62-second reel edited in code.
 
-**Available for contract and consulting work.** Web builds that outgrew their
-byte budget, localization that has to survive a dozen languages, and
-GDExtension work when the editor won't do what you need.
+**Available for contract and consulting work.** Web games built to a size
+budget, size and performance audits of what you already shipped
+(seventeen projects changed something after one), and playable ads:
+[what I take on](https://github.com/zednaked/work-with-me).
 
 **zednaked@gmail.com** · [LinkedIn](https://www.linkedin.com/in/thiago-g/)
 
